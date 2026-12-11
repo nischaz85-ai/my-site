@@ -1,36 +1,79 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ASVAB Prep
 
-## Getting Started
+A study site for the ASVAB (Armed Services Vocational Aptitude Battery): lessons, practice
+questions with explanations, vocabulary flashcards, and timed practice tests.
 
-First, run the development server:
+Built with Next.js (App Router), React, TypeScript, and Tailwind CSS. There is no database and no
+third-party service: content lives in the repository and study progress is saved in the browser.
+
+## What's in it
+
+| Area | Route | What it does |
+| --- | --- | --- |
+| Dashboard | `/` | Progress per subject, AFQT readiness, suggested next steps |
+| Study | `/study` | Short lessons for every topic, with worked examples |
+| Practice | `/practice` | Untimed questions by subject or topic, with an explanation after each |
+| Tests | `/test` | Timed AFQT test, full test, or a single section, with answer review |
+| Flashcards | `/flashcards` | Vocabulary deck for Word Knowledge |
+
+Subjects covered: Arithmetic Reasoning, Word Knowledge, Paragraph Comprehension, Mathematics
+Knowledge (these four make up the AFQT), General Science, Electronics Information, Auto & Shop
+Information, and Mechanical Comprehension. Assembling Objects is not included because it needs
+picture-based questions.
+
+Practice-test sections use the question counts and time limits of the computer-based test
+(CAT-ASVAB). The "AFQT mix" percentage shown in the app is raw accuracy with the verbal sections
+counted double; it is a study signal, not an official AFQT percentile.
+
+## Running it
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 and sign in.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Other commands:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build        # production build
+npm run lint         # ESLint
+npm run check:data   # validate the question bank, lessons, and flashcards
+```
 
-## Learn More
+## Signing in
 
-To learn more about Next.js, take a look at the following resources:
+Everyone shares one username and password; there are no individual accounts. The login is checked
+on the server and stored as an HTTP-only cookie for 30 days.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The password is not stored in this repository, only a hash used to verify it. To use your own
+login, set two environment variables (locally in `.env.local`, or in your host's project
+settings) and redeploy:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+SITE_USERNAME=yourname
+SITE_PASSWORD=your-password
+```
 
-## Deploy on Vercel
+To change the built-in default instead, run
+`node scripts/make-verifier.mjs <username> <password>` and paste the output into
+`DEFAULT_VERIFIER` in `lib/auth.ts`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Because the login is shared, progress (answers, completed lessons, flashcards, test history) is
+kept in each browser's local storage. It does not follow you to another device, and clearing site
+data erases it.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Editing content
+
+| File | Contents |
+| --- | --- |
+| `data/subjects.ts` | Subjects, their topics, and practice-test section lengths |
+| `data/questions/<subject>.ts` | Question bank for one subject |
+| `data/lessons/<subject>.ts` | Lessons for one subject |
+| `data/vocab.ts` | Flashcard words |
+| `lib/types.ts` | The shape every question, lesson, and flashcard must follow |
+
+A question's `topic` must match one of its subject's topics exactly. Answer choices are shuffled
+when shown, so don't write choices like "all of the above". Run `npm run check:data` after
+editing.

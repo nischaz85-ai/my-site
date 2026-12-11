@@ -1,15 +1,15 @@
 {
-  "name": "my-site",
-  "version": "0.1.0",
+  "name": "asvab-prep",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "check:data": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-data.mjs"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.106.0",
     "next": "^16.2.6",
     "react": "19.2.3",
     "react-dom": "19.2.3"
