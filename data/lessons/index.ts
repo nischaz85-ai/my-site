@@ -1,4 +1,5 @@
 import type { Lesson, SubjectId } from "@/lib/types";
+import { lessons as ao } from "./ao";
 import { lessons as ar } from "./ar";
 import { lessons as as_ } from "./as";
 import { lessons as ei } from "./ei";
@@ -17,6 +18,7 @@ export const lessonsBySubject: Record<SubjectId, Lesson[]> = {
   ei,
   as: as_,
   mc,
+  ao,
 };
 
 /** Every lesson, in study order. */

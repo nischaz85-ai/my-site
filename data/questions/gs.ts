@@ -714,4 +714,245 @@ export const questions: Question[] = [
     explanation:
       "From lowest to highest frequency the spectrum runs radio, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays. Gamma rays have the highest frequency, the shortest wavelength, and the most energy.",
   },
+  // ───────────────────────── Diagram questions ─────────────────────────
+  {
+    id: "gs-061",
+    subject: "gs",
+    topic: "Physics",
+    difficulty: 1,
+    figure: {
+      alt: "A transverse wave drawn along a dashed center line. A bracket labeled d spans the horizontal distance from the top of one crest to the top of the next crest.",
+      svg: "<svg viewBox=\"0 0 360 190\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"20\" y1=\"110\" x2=\"340\" y2=\"110\" stroke=\"var(--line)\" stroke-dasharray=\"5 5\"/><path d=\"M30 110 C40 89 50 70 60 70 S80 89 90 110 S110 150 120 150 S140 131 150 110 S170 70 180 70 S200 89 210 110 S230 150 240 150 S260 131 270 110 S290 70 300 70 S320 89 330 110\"/><g stroke=\"var(--line)\" stroke-width=\"1.25\" stroke-dasharray=\"3 4\"><line x1=\"60\" y1=\"50\" x2=\"60\" y2=\"64\"/><line x1=\"180\" y1=\"50\" x2=\"180\" y2=\"64\"/></g><g stroke=\"var(--accent)\"><line x1=\"60\" y1=\"40\" x2=\"180\" y2=\"40\"/><line x1=\"60\" y1=\"33\" x2=\"60\" y2=\"47\"/><line x1=\"180\" y1=\"33\" x2=\"180\" y2=\"47\"/></g><text x=\"120\" y=\"28\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\" font-size=\"14\">d</text></svg>",
+    },
+    question: "In the figure, the distance d is measured from the top of one crest of the wave to the top of the next crest. What property of the wave is d?",
+    choices: ["Amplitude", "Frequency", "Wavelength", "Period"],
+    answer: 2,
+    explanation:
+      "Wavelength is the distance between two matching points on neighboring waves, such as crest to crest. Amplitude is the height of a crest above the center line, and frequency and period describe timing, not distance.",
+  },
+  {
+    id: "gs-062",
+    subject: "gs",
+    topic: "Physics",
+    difficulty: 2,
+    figure: {
+      alt: "A light ray strikes a flat mirror and reflects. The incoming ray makes a 25° angle with the mirror surface. A dashed normal line stands at 90° to the mirror at the point where the ray hits, and the angle between the normal and the reflected ray is marked with a question mark.",
+      svg: "<svg viewBox=\"0 0 360 210\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"40\" y1=\"160\" x2=\"320\" y2=\"160\" stroke-width=\"3\"/><g stroke=\"var(--muted)\" stroke-width=\"1.25\"><line x1=\"60\" y1=\"162\" x2=\"52\" y2=\"172\"/><line x1=\"90\" y1=\"162\" x2=\"82\" y2=\"172\"/><line x1=\"120\" y1=\"162\" x2=\"112\" y2=\"172\"/><line x1=\"150\" y1=\"162\" x2=\"142\" y2=\"172\"/><line x1=\"180\" y1=\"162\" x2=\"172\" y2=\"172\"/><line x1=\"210\" y1=\"162\" x2=\"202\" y2=\"172\"/><line x1=\"240\" y1=\"162\" x2=\"232\" y2=\"172\"/><line x1=\"270\" y1=\"162\" x2=\"262\" y2=\"172\"/><line x1=\"300\" y1=\"162\" x2=\"292\" y2=\"172\"/></g><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"158\" stroke=\"var(--muted)\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><text x=\"180\" y=\"30\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">normal</text><line x1=\"44\" y1=\"96.6\" x2=\"180\" y2=\"160\"/><path d=\"M87.5 123.5 L100 122.7 L92.6 112.6\"/><line x1=\"180\" y1=\"160\" x2=\"316\" y2=\"96.6\"/><path d=\"M262.6 128.1 L270 118 L257.5 117.2\"/><path d=\"M130 160 A50 50 0 0 1 134.7 138.9\" stroke-width=\"1.5\"/><text x=\"108\" y=\"154\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">25°</text><path d=\"M180 116 A44 44 0 0 1 219.9 141.4\" stroke=\"var(--accent)\"/><text x=\"213\" y=\"111\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\" font-size=\"14\">?</text><text x=\"62\" y=\"80\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">incoming ray</text><text x=\"298\" y=\"80\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">reflected ray</text><text x=\"180\" y=\"194\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">mirror</text></svg>",
+    },
+    question: "In the figure, a light ray strikes a flat mirror at an angle of 25° to the mirror's surface. What is the angle of reflection, the angle marked with a question mark?",
+    choices: ["65°", "25°", "50°", "130°"],
+    answer: 0,
+    explanation:
+      "Angles of incidence and reflection are measured from the normal, the line at 90° to the mirror. The incoming ray is 90° − 25° = 65° from the normal, and the law of reflection says the angle of reflection equals the angle of incidence, so it is also 65°.",
+  },
+  {
+    id: "gs-063",
+    subject: "gs",
+    topic: "Physics",
+    difficulty: 2,
+    figure: {
+      alt: "A distance-time graph with time in seconds from 0 to 8 and distance in meters from 0 to 16. Segment A is a straight line from (0 s, 0 m) to (2 s, 8 m). Segment B is flat from (2 s, 8 m) to (5 s, 8 m). Segment C is a straight line from (5 s, 8 m) to (7 s, 14 m).",
+      svg: "<svg viewBox=\"0 0 360 240\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g stroke=\"var(--line)\" stroke-width=\"1\"><line x1=\"92\" y1=\"30\" x2=\"92\" y2=\"190\"/><line x1=\"124\" y1=\"30\" x2=\"124\" y2=\"190\"/><line x1=\"156\" y1=\"30\" x2=\"156\" y2=\"190\"/><line x1=\"188\" y1=\"30\" x2=\"188\" y2=\"190\"/><line x1=\"220\" y1=\"30\" x2=\"220\" y2=\"190\"/><line x1=\"252\" y1=\"30\" x2=\"252\" y2=\"190\"/><line x1=\"284\" y1=\"30\" x2=\"284\" y2=\"190\"/><line x1=\"316\" y1=\"30\" x2=\"316\" y2=\"190\"/><line x1=\"60\" y1=\"170\" x2=\"316\" y2=\"170\"/><line x1=\"60\" y1=\"150\" x2=\"316\" y2=\"150\"/><line x1=\"60\" y1=\"130\" x2=\"316\" y2=\"130\"/><line x1=\"60\" y1=\"110\" x2=\"316\" y2=\"110\"/><line x1=\"60\" y1=\"90\" x2=\"316\" y2=\"90\"/><line x1=\"60\" y1=\"70\" x2=\"316\" y2=\"70\"/><line x1=\"60\" y1=\"50\" x2=\"316\" y2=\"50\"/><line x1=\"60\" y1=\"30\" x2=\"316\" y2=\"30\"/></g><g stroke=\"var(--muted)\" stroke-width=\"1.5\"><line x1=\"60\" y1=\"30\" x2=\"60\" y2=\"190\"/><line x1=\"60\" y1=\"190\" x2=\"316\" y2=\"190\"/></g><g fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\"><text x=\"60\" y=\"205\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">0</text><text x=\"92\" y=\"205\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">1</text><text x=\"124\" y=\"205\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">2</text><text x=\"156\" y=\"205\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">3</text><text x=\"188\" y=\"205\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">4</text><text x=\"220\" y=\"205\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">5</text><text x=\"252\" y=\"205\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">6</text><text x=\"284\" y=\"205\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">7</text><text x=\"316\" y=\"205\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">8</text></g><g fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"end\"><text x=\"53\" y=\"194\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"end\">0</text><text x=\"53\" y=\"174\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"end\">2</text><text x=\"53\" y=\"154\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"end\">4</text><text x=\"53\" y=\"134\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"end\">6</text><text x=\"53\" y=\"114\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"end\">8</text><text x=\"53\" y=\"94\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"end\">10</text><text x=\"53\" y=\"74\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"end\">12</text><text x=\"53\" y=\"54\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"end\">14</text><text x=\"53\" y=\"34\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\" text-anchor=\"end\">16</text></g><text x=\"188\" y=\"228\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">Time (s)</text><text x=\"18\" y=\"110\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\" transform=\"rotate(-90 18 110)\">Distance (m)</text><path d=\"M60 190 L124 110 L220 110\" stroke-width=\"2.5\"/><path d=\"M220 110 L284 50\" stroke=\"var(--accent)\" stroke-width=\"2.5\"/><g fill=\"currentColor\" stroke=\"none\"><circle cx=\"60\" cy=\"190\" r=\"3.5\"/><circle cx=\"124\" cy=\"110\" r=\"3.5\"/><circle cx=\"220\" cy=\"110\" r=\"3.5\"/><circle cx=\"284\" cy=\"50\" r=\"3.5\"/></g><g stroke=\"var(--muted)\" stroke-width=\"1\" fill=\"var(--surface)\"><circle cx=\"76\" cy=\"137\" r=\"10\"/><circle cx=\"172\" cy=\"92\" r=\"10\"/><circle cx=\"236\" cy=\"66\" r=\"10\"/></g><g stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"76\" y=\"141\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">A</text><text x=\"172\" y=\"96\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">B</text><text x=\"236\" y=\"70\" fill=\"var(--accent)\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">C</text></g></svg>",
+    },
+    question: "The graph shows the distance a cart has traveled over time. What is the cart's speed during segment C?",
+    choices: ["2 m/s", "4 m/s", "7 m/s", "3 m/s"],
+    answer: 3,
+    explanation:
+      "Speed is the change in distance divided by the change in time, which is the slope of a distance-time graph. During segment C the cart goes from 8 m to 14 m (6 m) between 5 s and 7 s (2 s), so its speed is 6 ÷ 2 = 3 m/s.",
+  },
+  {
+    id: "gs-064",
+    subject: "gs",
+    topic: "Physics",
+    difficulty: 2,
+    figure: {
+      alt: "A light ray travels down through air and strikes a water surface at an angle. A dashed normal line is drawn at 90° to the surface. Four possible paths in the water are shown: path A crosses to the same side of the normal as the incoming ray, path B bends closer to the normal, path C continues in a straight line, and path D bends farther from the normal.",
+      svg: "<svg viewBox=\"0 0 360 230\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"90\" width=\"320\" height=\"132\" fill=\"var(--sunken)\" stroke=\"none\"/><line x1=\"20\" y1=\"90\" x2=\"340\" y2=\"90\"/><line x1=\"170\" y1=\"30\" x2=\"170\" y2=\"216\" stroke=\"var(--muted)\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><text x=\"170\" y=\"21\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">normal</text><text x=\"34\" y=\"76\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">air</text><text x=\"34\" y=\"112\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">water</text><line x1=\"88.1\" y1=\"32.6\" x2=\"170\" y2=\"90\"/><path d=\"M123.7 51.5 L129 61.3 L117.9 59.7\"/><text x=\"80\" y=\"40\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">light ray</text><g stroke-dasharray=\"6 5\" stroke-width=\"1.75\"><line x1=\"170\" y1=\"90\" x2=\"119.3\" y2=\"198.7\"/><line x1=\"170\" y1=\"90\" x2=\"243.9\" y2=\"184.6\"/><line x1=\"170\" y1=\"90\" x2=\"268.3\" y2=\"158.9\"/><line x1=\"170\" y1=\"90\" x2=\"284.1\" y2=\"127.1\"/></g><g stroke-width=\"1.75\"><path d=\"M128 191.7 L119.3 198.7 L119 187.5\"/><path d=\"M241.6 173.6 L243.9 184.6 L233.8 179.8\"/><path d=\"M263 149.1 L268.3 158.9 L257.2 157.3\"/><path d=\"M276.1 119.2 L284.1 127.1 L273.1 128.8\"/></g><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" font-size=\"13\"><text x=\"112\" y=\"216\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">A</text><text x=\"254\" y=\"202\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">B</text><text x=\"282\" y=\"173\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">C</text><text x=\"299\" y=\"136\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">D</text></g></svg>",
+    },
+    question: "In the figure, a ray of light traveling through air strikes the surface of a pool of water at an angle. Which dashed path does the ray follow in the water?",
+    choices: ["Path A", "Path B", "Path C", "Path D"],
+    answer: 1,
+    explanation:
+      "Light slows down when it passes from air into water, so it refracts toward the normal. Path B is the one that bends closer to the normal; path C would mean no bending at all, and path D bends the wrong way.",
+  },
+  {
+    id: "gs-065",
+    subject: "gs",
+    topic: "Physics",
+    difficulty: 2,
+    figure: {
+      alt: "A beam of white light enters the left side of a triangular glass prism and leaves the right side spread into a fan of rays. Ray X at the top of the fan is turned the least from the beam's original direction, and ray Y at the bottom is turned the most.",
+      svg: "<svg viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M170 30 L240 170 L100 170 Z\" fill=\"var(--sunken)\"/><text x=\"170\" y=\"160\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">glass prism</text><line x1=\"20\" y1=\"140\" x2=\"128\" y2=\"114\"/><path d=\"M71.5 132.8 L80 125.6 L69.1 123\"/><text x=\"58\" y=\"160\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">white light</text><g stroke=\"var(--muted)\" stroke-width=\"1.25\"><path d=\"M128 114 L211.5 113 L335 147\"/><path d=\"M128 114 L214.6 119.2 L335 168\"/></g><path d=\"M128 114 L217.6 125.2 L335 190\"/><path d=\"M128 114 L208.5 107 L335 125\" stroke=\"var(--accent)\"/><text x=\"347\" y=\"130\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\" font-size=\"14\">X</text><text x=\"347\" y=\"195\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\">Y</text></svg>",
+    },
+    question: "In the figure, a glass prism spreads a beam of white light into the colors of the visible spectrum. Which color of light is ray X?",
+    choices: ["Red", "Violet", "Green", "Yellow"],
+    answer: 0,
+    explanation:
+      "A prism bends each color by a different amount: red light, with the longest wavelength, is bent the least and violet is bent the most. Ray X is turned the least from the original direction of the beam, so it is red, and ray Y is violet.",
+  },
+  {
+    id: "gs-066",
+    subject: "gs",
+    topic: "Chemistry",
+    difficulty: 3,
+    figure: {
+      alt: "A shell model of a particle. The nucleus is labeled 11 p and 12 n, where p means proton and n means neutron. Two electrons are on the inner shell and eight electrons are on the outer shell.",
+      svg: "<svg viewBox=\"0 0 360 230\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g stroke=\"var(--muted)\" stroke-width=\"1.5\"><circle cx=\"130\" cy=\"115\" r=\"55\"/><circle cx=\"130\" cy=\"115\" r=\"88\"/></g><circle cx=\"130\" cy=\"115\" r=\"30\" fill=\"var(--sunken)\"/><text x=\"130\" y=\"111\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">11 p</text><text x=\"130\" y=\"128\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">12 n</text><g fill=\"currentColor\" stroke=\"none\"><circle cx=\"130\" cy=\"60\" r=\"5\"/><circle cx=\"130\" cy=\"170\" r=\"5\"/><circle cx=\"211.3\" cy=\"81.3\" r=\"5\"/><circle cx=\"163.7\" cy=\"33.7\" r=\"5\"/><circle cx=\"96.3\" cy=\"33.7\" r=\"5\"/><circle cx=\"48.7\" cy=\"81.3\" r=\"5\"/><circle cx=\"48.7\" cy=\"148.7\" r=\"5\"/><circle cx=\"96.3\" cy=\"196.3\" r=\"5\"/><circle cx=\"163.7\" cy=\"196.3\" r=\"5\"/><circle cx=\"211.3\" cy=\"148.7\" r=\"5\"/></g><g fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\"><text x=\"252\" y=\"92\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">p = proton</text><text x=\"252\" y=\"114\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">n = neutron</text><text x=\"268\" y=\"136\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">= electron</text></g><circle cx=\"257\" cy=\"132\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+    },
+    question: "The figure shows a model of a single particle with its protons, neutrons, and electrons. What is the overall electric charge of this particle?",
+    choices: ["−1", "0", "+2", "+1"],
+    answer: 3,
+    explanation:
+      "Each proton has a charge of +1, each electron has a charge of −1, and neutrons have no charge. The particle has 11 protons but only 2 + 8 = 10 electrons, so its overall charge is 11 − 10 = +1 (it is a sodium ion).",
+  },
+  {
+    id: "gs-067",
+    subject: "gs",
+    topic: "Chemistry",
+    difficulty: 2,
+    figure: {
+      alt: "A single periodic table tile. From top to bottom it reads: 15, P, Phosphorus, 30.97.",
+      svg: "<svg viewBox=\"0 0 360 190\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"125\" y=\"25\" width=\"110\" height=\"140\" rx=\"6\" fill=\"var(--sunken)\"/><text x=\"180\" y=\"54\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\">15</text><text x=\"180\" y=\"88\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\" font-size=\"14\" font-weight=\"700\">P</text><text x=\"180\" y=\"118\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">Phosphorus</text><text x=\"180\" y=\"148\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\">30.97</text></svg>",
+    },
+    question: "The figure shows the periodic table entry for phosphorus. How many neutrons are in a phosphorus atom that has a mass number of 31?",
+    choices: ["15", "16", "31", "46"],
+    answer: 1,
+    explanation:
+      "The whole number on the tile, 15, is the atomic number, which is the number of protons. Mass number is protons plus neutrons, so the atom has 31 − 15 = 16 neutrons.",
+  },
+  {
+    id: "gs-068",
+    subject: "gs",
+    topic: "Chemistry",
+    difficulty: 1,
+    figure: {
+      alt: "A pH scale drawn as a strip of boxes numbered 0 through 14. An arrow labeled solution points to the box numbered 8.",
+      svg: "<svg viewBox=\"0 0 360 160\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"80\" width=\"300\" height=\"28\" fill=\"var(--sunken)\"/><g stroke-width=\"1.25\"><line x1=\"50\" y1=\"80\" x2=\"50\" y2=\"108\"/><line x1=\"70\" y1=\"80\" x2=\"70\" y2=\"108\"/><line x1=\"90\" y1=\"80\" x2=\"90\" y2=\"108\"/><line x1=\"110\" y1=\"80\" x2=\"110\" y2=\"108\"/><line x1=\"130\" y1=\"80\" x2=\"130\" y2=\"108\"/><line x1=\"150\" y1=\"80\" x2=\"150\" y2=\"108\"/><line x1=\"170\" y1=\"80\" x2=\"170\" y2=\"108\"/><line x1=\"190\" y1=\"80\" x2=\"190\" y2=\"108\"/><line x1=\"210\" y1=\"80\" x2=\"210\" y2=\"108\"/><line x1=\"230\" y1=\"80\" x2=\"230\" y2=\"108\"/><line x1=\"250\" y1=\"80\" x2=\"250\" y2=\"108\"/><line x1=\"270\" y1=\"80\" x2=\"270\" y2=\"108\"/><line x1=\"290\" y1=\"80\" x2=\"290\" y2=\"108\"/><line x1=\"310\" y1=\"80\" x2=\"310\" y2=\"108\"/></g><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\"><text x=\"40\" y=\"98\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">0</text><text x=\"60\" y=\"98\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">1</text><text x=\"80\" y=\"98\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">2</text><text x=\"100\" y=\"98\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">3</text><text x=\"120\" y=\"98\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">4</text><text x=\"140\" y=\"98\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">5</text><text x=\"160\" y=\"98\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">6</text><text x=\"180\" y=\"98\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">7</text><text x=\"200\" y=\"98\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">8</text><text x=\"220\" y=\"98\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">9</text><text x=\"240\" y=\"98\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">10</text><text x=\"260\" y=\"98\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">11</text><text x=\"280\" y=\"98\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">12</text><text x=\"300\" y=\"98\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">13</text><text x=\"320\" y=\"98\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">14</text></g><rect x=\"190\" y=\"80\" width=\"20\" height=\"28\" stroke=\"var(--accent)\" stroke-width=\"2.5\"/><line x1=\"200\" y1=\"40\" x2=\"200\" y2=\"70\" stroke=\"var(--accent)\"/><path d=\"M194 61 L200 71 L206 61\" stroke=\"var(--accent)\"/><text x=\"200\" y=\"30\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\">solution</text><text x=\"180\" y=\"136\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">pH scale</text></svg>",
+    },
+    question: "The arrow in the figure marks the pH of a solution on the pH scale. How is this solution best described?",
+    choices: ["Strongly acidic", "Slightly acidic", "Slightly basic", "Strongly basic"],
+    answer: 2,
+    explanation:
+      "A pH of 7 is neutral, values below 7 are acidic, and values above 7 are basic. The arrow points to 8, which is just above neutral, so the solution is slightly basic.",
+  },
+  {
+    id: "gs-069",
+    subject: "gs",
+    topic: "Chemistry",
+    difficulty: 2,
+    figure: {
+      alt: "A graph of temperature in °C against heat added for a sample that starts as ice. Segment A slopes up from below 0 °C to 0 °C, segment B is flat at 0 °C, segment C slopes up from 0 °C to 100 °C, segment D is flat at 100 °C, and segment E slopes up above 100 °C.",
+      svg: "<svg viewBox=\"0 0 360 240\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g stroke=\"var(--line)\" stroke-width=\"1.25\" stroke-dasharray=\"4 5\"><line x1=\"60\" y1=\"160\" x2=\"330\" y2=\"160\"/><line x1=\"60\" y1=\"72\" x2=\"330\" y2=\"72\"/></g><g stroke=\"var(--muted)\" stroke-width=\"1.5\"><line x1=\"60\" y1=\"204\" x2=\"60\" y2=\"26\"/><path d=\"M55 35 L60 25 L65 35\"/><line x1=\"60\" y1=\"204\" x2=\"338\" y2=\"204\"/><path d=\"M329 199 L339 204 L329 209\"/><line x1=\"55\" y1=\"160\" x2=\"60\" y2=\"160\"/><line x1=\"55\" y1=\"72\" x2=\"60\" y2=\"72\"/></g><text x=\"50\" y=\"164\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">0</text><text x=\"50\" y=\"76\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">100</text><text x=\"16\" y=\"115\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\" transform=\"rotate(-90 16 115)\">Temperature (°C)</text><text x=\"199\" y=\"227\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">Heat added</text><path d=\"M72 188 L105 160 L150 160 L205 72\" stroke-width=\"2.5\"/><path d=\"M290 72 L325 44\" stroke-width=\"2.5\"/><path d=\"M205 72 L290 72\" stroke=\"var(--accent)\" stroke-width=\"3\"/><g fill=\"currentColor\" stroke=\"none\"><circle cx=\"72\" cy=\"188\" r=\"3.5\"/><circle cx=\"105\" cy=\"160\" r=\"3.5\"/><circle cx=\"150\" cy=\"160\" r=\"3.5\"/><circle cx=\"205\" cy=\"72\" r=\"3.5\"/><circle cx=\"290\" cy=\"72\" r=\"3.5\"/><circle cx=\"325\" cy=\"44\" r=\"3.5\"/></g><g stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"100\" y=\"190\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">A</text><text x=\"128\" y=\"149\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">B</text><text x=\"194\" y=\"124\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">C</text><text x=\"247\" y=\"60\" fill=\"var(--accent)\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">D</text><text x=\"322\" y=\"68\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">E</text></g></svg>",
+    },
+    question: "The graph shows the temperature of a sample of water as heat is added at a steady rate, starting with ice. What is happening to the sample during segment D?",
+    choices: ["It is boiling, changing from a liquid to a gas", "It is melting, changing from a solid to a liquid", "It is liquid water that is getting warmer", "It is steam that is getting hotter"],
+    answer: 0,
+    explanation:
+      "During a change of state the added heat goes into separating the particles instead of raising the temperature, so the graph is flat. Segment D is the flat part at 100 °C, the boiling point of water, so the liquid is turning into steam; the flat part at 0 °C is melting.",
+  },
+  {
+    id: "gs-070",
+    subject: "gs",
+    topic: "Earth & Space Science",
+    difficulty: 1,
+    figure: {
+      alt: "A cross-section of Earth drawn as four nested circles: a thin outermost layer, a thick layer beneath it, a shaded ring marked X beneath that, and a small central sphere.",
+      svg: "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"150\" cy=\"110\" r=\"95\" fill=\"var(--surface)\"/><circle cx=\"150\" cy=\"110\" r=\"87\" stroke-width=\"1.5\"/><circle cx=\"150\" cy=\"110\" r=\"52\" fill=\"var(--sunken)\"/><circle cx=\"150\" cy=\"110\" r=\"24\" fill=\"var(--surface)\"/><circle cx=\"182.9\" cy=\"91\" r=\"3\" fill=\"var(--accent)\" stroke=\"none\"/><line x1=\"182.9\" y1=\"91\" x2=\"284\" y2=\"50\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/><text x=\"296\" y=\"51\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\" font-size=\"14\">X</text></svg>",
+    },
+    question: "The figure shows a cross-section of Earth with its four main layers. Which layer is the shaded one marked X?",
+    choices: ["Crust", "Mantle", "Outer core", "Inner core"],
+    answer: 2,
+    explanation:
+      "From the surface inward, Earth's layers are the crust, mantle, outer core, and inner core. Layer X is the third layer down and surrounds the central inner core, so it is the outer core, which is made of liquid iron and nickel.",
+  },
+  {
+    id: "gs-071",
+    subject: "gs",
+    topic: "Earth & Space Science",
+    difficulty: 2,
+    figure: {
+      alt: "A diagram, not to scale, with the Sun on the left, Earth in the middle, and the Moon on the right, all in a straight line. Sunlight travels from the Sun to Earth, and a shaded band extends from Earth, on the side away from the Sun, and covers the Moon.",
+      svg: "<svg viewBox=\"0 0 400 170\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M230 62 L388 73 L388 87 L230 98 Z\" fill=\"var(--sunken)\" stroke=\"none\"/><g stroke=\"var(--muted)\" stroke-width=\"1.25\" stroke-dasharray=\"4 5\"><line x1=\"58\" y1=\"42\" x2=\"230\" y2=\"62\"/><line x1=\"58\" y1=\"118\" x2=\"230\" y2=\"98\"/></g><circle cx=\"55\" cy=\"80\" r=\"38\" fill=\"var(--surface)\"/><circle cx=\"230\" cy=\"80\" r=\"18\" fill=\"var(--surface)\"/><circle cx=\"335\" cy=\"80\" r=\"7\" fill=\"var(--sunken)\"/><g stroke=\"var(--muted)\" stroke-width=\"1.5\"><line x1=\"108\" y1=\"80\" x2=\"196\" y2=\"80\"/><path d=\"M187 74 L197 80 L187 86\"/></g><text x=\"152\" y=\"72\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">sunlight</text><text x=\"55\" y=\"142\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Sun</text><text x=\"230\" y=\"124\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Earth</text><text x=\"335\" y=\"114\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Moon</text><text x=\"392\" y=\"20\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">not to scale</text></svg>",
+    },
+    question: "The figure shows the positions of the Sun, Earth, and Moon at one moment. Which event is taking place?",
+    choices: ["A solar eclipse", "A lunar eclipse", "A new moon", "A first quarter moon"],
+    answer: 1,
+    explanation:
+      "Earth is directly between the Sun and the Moon, so Earth's shadow falls on the Moon and darkens it. That is a lunar eclipse; a solar eclipse and a new moon both need the Moon to be between the Sun and Earth.",
+  },
+  {
+    id: "gs-072",
+    subject: "gs",
+    topic: "Earth & Space Science",
+    difficulty: 2,
+    figure: {
+      alt: "The Sun on the left sends sunlight toward Earth on the right. Earth's axis is tilted so that the north end, marked N, leans away from the Sun and the south end, marked S, leans toward the Sun. The equator is drawn across Earth and the half of Earth facing away from the Sun is shaded.",
+      svg: "<svg viewBox=\"0 0 400 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"58\" cy=\"100\" r=\"36\" fill=\"var(--surface)\"/><text x=\"58\" y=\"160\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Sun</text><g stroke=\"var(--muted)\" stroke-width=\"1.5\"><line x1=\"108\" y1=\"72\" x2=\"236\" y2=\"72\"/><path d=\"M227 66 L237 72 L227 78\"/><line x1=\"108\" y1=\"100\" x2=\"236\" y2=\"100\"/><path d=\"M227 94 L237 100 L227 106\"/><line x1=\"108\" y1=\"128\" x2=\"236\" y2=\"128\"/><path d=\"M227 122 L237 128 L227 134\"/></g><text x=\"170\" y=\"56\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">sunlight</text><path d=\"M290 58 A42 42 0 0 1 290 142 Z\" fill=\"var(--sunken)\" stroke=\"none\"/><circle cx=\"290\" cy=\"100\" r=\"42\"/><line x1=\"251.5\" y1=\"83.3\" x2=\"328.5\" y2=\"116.7\" stroke=\"var(--muted)\" stroke-width=\"1.5\"/><line x1=\"316.3\" y1=\"39.5\" x2=\"263.7\" y2=\"160.5\" stroke=\"var(--accent)\"/><text x=\"325\" y=\"34\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\" font-size=\"14\">N</text><text x=\"255\" y=\"178\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\" font-size=\"14\">S</text><text x=\"338\" y=\"128\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">equator</text><text x=\"290\" y=\"194\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Earth</text></svg>",
+    },
+    question: "The figure (not to scale) shows Earth at one point in its yearly orbit around the Sun. N marks the north end of Earth's axis. What season is it in the Northern Hemisphere?",
+    choices: ["Spring", "Summer", "Fall", "Winter"],
+    answer: 3,
+    explanation:
+      "The north end of Earth's axis is tilted away from the Sun, so the Northern Hemisphere receives less direct sunlight and has shorter days. That makes it winter in the north and summer in the Southern Hemisphere.",
+  },
+  {
+    id: "gs-073",
+    subject: "gs",
+    topic: "Earth & Space Science",
+    difficulty: 3,
+    figure: {
+      alt: "A cliff face with four flat rock layers stacked from top to bottom: A at the ground surface, then B, C, and D at the bottom. A slanted band of rock marked X cuts across all four layers from the bottom of the cliff up to the ground surface.",
+      svg: "<svg viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"45\" width=\"280\" height=\"150\" fill=\"var(--sunken)\" stroke=\"none\"/><g stroke-width=\"1.5\"><line x1=\"40\" y1=\"82\" x2=\"320\" y2=\"82\"/><line x1=\"40\" y1=\"120\" x2=\"320\" y2=\"120\"/><line x1=\"40\" y1=\"158\" x2=\"320\" y2=\"158\"/></g><path d=\"M195 195 L222 195 L262 45 L235 45 Z\" fill=\"var(--surface)\" stroke=\"var(--accent)\"/><rect x=\"40\" y=\"45\" width=\"280\" height=\"150\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\"><text x=\"80\" y=\"69\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">A</text><text x=\"80\" y=\"106\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">B</text><text x=\"80\" y=\"144\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">C</text><text x=\"80\" y=\"182\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">D</text></g><text x=\"228.5\" y=\"125\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\" font-size=\"14\">X</text><text x=\"110\" y=\"33\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">ground surface</text></svg>",
+    },
+    question: "The figure shows a cliff face with four sedimentary rock layers, A through D, that have not been overturned. X is a band of igneous rock that formed when magma forced its way through the layers and hardened. Which rock is the youngest?",
+    choices: ["Layer A", "Layer C", "Intrusion X", "Layer D"],
+    answer: 2,
+    explanation:
+      "In undisturbed sedimentary rock the bottom layer is the oldest and the top layer is the youngest of the layers. But anything that cuts across layers must be younger than the layers it cuts, and X cuts through all four, including layer A, so X is the youngest rock.",
+  },
+  {
+    id: "gs-074",
+    subject: "gs",
+    topic: "Life Science",
+    difficulty: 3,
+    figure: {
+      alt: "An energy pyramid with four levels. From bottom to top the levels are Plants, Caterpillars, Songbirds, and Hawks. The Plants level is labeled 10,000 kcal and the Songbirds level is labeled with a question mark.",
+      svg: "<svg viewBox=\"0 0 400 220\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"120\" y=\"28\" width=\"60\" height=\"42\" fill=\"var(--sunken)\"/><rect x=\"60\" y=\"112\" width=\"180\" height=\"42\" fill=\"var(--sunken)\"/><rect x=\"30\" y=\"154\" width=\"240\" height=\"42\" fill=\"var(--sunken)\"/><rect x=\"90\" y=\"70\" width=\"120\" height=\"42\" fill=\"var(--sunken)\" stroke=\"var(--accent)\" stroke-width=\"2.5\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"150\" y=\"54\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Hawks</text><text x=\"150\" y=\"96\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Songbirds</text><text x=\"150\" y=\"138\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Caterpillars</text><text x=\"150\" y=\"180\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Plants</text></g><text x=\"284\" y=\"180\" fill=\"currentColor\" stroke=\"none\">10,000 kcal</text><text x=\"224\" y=\"96\" fill=\"var(--accent)\" stroke=\"none\">? kcal</text></svg>",
+    },
+    question: "In the energy pyramid shown, the plants hold 10,000 kcal of energy. If about 10% of the energy at each level is passed on to the level above it, about how much energy reaches the songbirds?",
+    choices: ["10 kcal", "100 kcal", "1,000 kcal", "5,000 kcal"],
+    answer: 1,
+    explanation:
+      "The songbirds are two levels above the plants, so take 10% twice: the caterpillars get about 1,000 kcal and the songbirds get about 100 kcal. Most of the energy at each level is used by the organisms or lost as heat.",
+  },
+  {
+    id: "gs-075",
+    subject: "gs",
+    topic: "Life Science",
+    difficulty: 2,
+    figure: {
+      alt: "An empty Punnett square with four boxes. Parent 1 contributes the alleles B and b, written across the top. Parent 2 contributes the alleles b and b, written down the left side.",
+      svg: "<svg viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"150\" y=\"75\" width=\"120\" height=\"120\" fill=\"var(--sunken)\"/><line x1=\"210\" y1=\"75\" x2=\"210\" y2=\"195\"/><line x1=\"150\" y1=\"135\" x2=\"270\" y2=\"135\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\"><text x=\"180\" y=\"64\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\">B</text><text x=\"240\" y=\"64\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\">b</text><text x=\"134\" y=\"110\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\">b</text><text x=\"134\" y=\"170\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\">b</text></g><text x=\"210\" y=\"32\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">Parent 1</text><text x=\"72\" y=\"140\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">Parent 2</text></svg>",
+    },
+    question: "In guinea pigs, the allele for black fur (B) is dominant over the allele for white fur (b). The figure shows a Punnett square for a cross between two guinea pigs, with the boxes left empty. What percentage of the offspring is expected to have white fur?",
+    choices: ["0%", "25%", "100%", "50%"],
+    answer: 3,
+    explanation:
+      "Filling in the boxes gives Bb, bb, Bb, and bb. Only bb offspring have white fur, because a single B allele is enough to make the fur black, so 2 of the 4 boxes, or 50%, are white.",
+  },
+  {
+    id: "gs-076",
+    subject: "gs",
+    topic: "Life Science",
+    difficulty: 1,
+    figure: {
+      alt: "A box-shaped plant cell with four labeled parts. A points to one of several small ovals scattered in the cell. B points to a round body containing a dark dot. C points to a very large sac filling the middle of the cell. D points to the thick outer boundary of the cell.",
+      svg: "<svg viewBox=\"0 0 360 235\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"22\" width=\"200\" height=\"186\" rx=\"14\" stroke-width=\"4.5\" fill=\"var(--surface)\"/><rect x=\"68\" y=\"30\" width=\"184\" height=\"170\" rx=\"9\" stroke-width=\"1.25\"/><rect x=\"118\" y=\"82\" width=\"118\" height=\"86\" rx=\"30\" fill=\"var(--sunken)\" stroke-width=\"1.5\"/><circle cx=\"100\" cy=\"64\" r=\"17\" fill=\"var(--sunken)\"/><circle cx=\"104\" cy=\"68\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><g stroke-width=\"1.5\" fill=\"var(--sunken)\"><ellipse cx=\"168\" cy=\"54\" rx=\"14\" ry=\"7\"/><ellipse cx=\"220\" cy=\"58\" rx=\"14\" ry=\"7\"/><ellipse cx=\"92\" cy=\"128\" rx=\"7\" ry=\"14\"/><ellipse cx=\"150\" cy=\"184\" rx=\"14\" ry=\"7\"/><ellipse cx=\"208\" cy=\"184\" rx=\"14\" ry=\"7\"/></g><g stroke-width=\"1\"><line x1=\"160\" y1=\"54\" x2=\"176\" y2=\"54\"/><line x1=\"212\" y1=\"58\" x2=\"222\" y2=\"58\"/><line x1=\"92\" y1=\"120\" x2=\"92\" y2=\"136\"/><line x1=\"142\" y1=\"184\" x2=\"158\" y2=\"184\"/><line x1=\"200\" y1=\"184\" x2=\"216\" y2=\"184\"/></g><g stroke-width=\"1.25\"><line x1=\"228\" y1=\"57\" x2=\"292\" y2=\"42\"/><line x1=\"92\" y1=\"58\" x2=\"42\" y2=\"42\"/><line x1=\"205\" y1=\"126\" x2=\"292\" y2=\"126\"/><line x1=\"60\" y1=\"160\" x2=\"42\" y2=\"172\"/></g><g fill=\"currentColor\" stroke=\"none\"><circle cx=\"228\" cy=\"57\" r=\"2.5\"/><circle cx=\"92\" cy=\"58\" r=\"2.5\"/><circle cx=\"205\" cy=\"126\" r=\"2.5\"/><circle cx=\"60\" cy=\"160\" r=\"2.5\"/></g><g fill=\"currentColor\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\"><text x=\"303\" y=\"45\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">A</text><text x=\"31\" y=\"44\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">B</text><text x=\"303\" y=\"131\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">C</text><text x=\"31\" y=\"181\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">D</text></g><text x=\"160\" y=\"228\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">plant cell</text></svg>",
+    },
+    question: "The figure shows a simplified plant cell. Which labeled part is a chloroplast, the structure where photosynthesis takes place?",
+    choices: ["Part A", "Part B", "Part C", "Part D"],
+    answer: 0,
+    explanation:
+      "Chloroplasts are the small oval structures scattered through a plant cell, and they hold the chlorophyll that captures light for photosynthesis. Part B is the nucleus, part C is the large central vacuole that stores water, and part D is the cell wall.",
+  },
 ];

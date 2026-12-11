@@ -1,10 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
 import { allLessons, lessonsBySubject } from "@/data/lessons";
 import { afqtSubjects, getSubject, subjects } from "@/data/subjects";
-import { resetProgress, useProgress } from "@/lib/progress";
+import { useProgress } from "@/lib/progress";
 import {
   AFQT_MIN_ANSWERS,
   accuracy,
@@ -13,11 +12,11 @@ import {
   subjectTally,
   weakestTopics,
 } from "@/lib/stats";
+import { ResetPanel } from "./ResetPanel";
 import { AfqtBadge, CodeTag, PageHeader, ProgressBar, Stat } from "./ui";
 
 export function Dashboard() {
   const progress = useProgress();
-  const [confirmingReset, setConfirmingReset] = useState(false);
 
   const overall = overallTally(progress);
   const overallAccuracy = accuracy(overall);
@@ -161,36 +160,7 @@ export function Dashboard() {
         </ul>
       </section>
 
-      {!isNew ? (
-        <section className="mt-12 border-t border-line pt-6">
-          {confirmingReset ? (
-            <div role="alertdialog" aria-label="Reset progress" className="flex flex-wrap items-center gap-3">
-              <p className="text-sm font-medium">
-                Erase all saved answers, lessons, flashcards, and test attempts on this device?
-              </p>
-              <button
-                className="btn btn-sm bg-bad text-surface"
-                onClick={() => {
-                  resetProgress();
-                  setConfirmingReset(false);
-                }}
-              >
-                Erase everything
-              </button>
-              <button className="btn btn-ghost btn-sm" onClick={() => setConfirmingReset(false)}>
-                Cancel
-              </button>
-            </div>
-          ) : (
-            <button
-              className="text-sm text-muted underline-offset-4 hover:text-ink hover:underline"
-              onClick={() => setConfirmingReset(true)}
-            >
-              Reset progress on this device
-            </button>
-          )}
-        </section>
-      ) : null}
+      <ResetPanel progress={progress} />
     </div>
   );
 }

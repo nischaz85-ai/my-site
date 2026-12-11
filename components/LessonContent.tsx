@@ -1,4 +1,5 @@
 import type { Lesson, LessonBlock } from "@/lib/types";
+import { FigureView } from "./QuestionView";
 
 function Block({ block }: { block: LessonBlock }) {
   switch (block.type) {
@@ -77,6 +78,16 @@ function Block({ block }: { block: LessonBlock }) {
             <span className="font-semibold">{block.answer}</span>
           </p>
         </div>
+      );
+
+    case "figure":
+      return (
+        <figure className="card p-3 sm:p-4">
+          <FigureView figure={block.figure} />
+          {block.caption ? (
+            <figcaption className="mt-2 text-center text-sm text-muted">{block.caption}</figcaption>
+          ) : null}
+        </figure>
       );
 
     case "tip":

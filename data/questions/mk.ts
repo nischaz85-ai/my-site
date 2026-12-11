@@ -683,4 +683,365 @@ export const questions: Question[] = [
     explanation:
       "C = 2πr, so 2πr = 18π and r = 9. Area = πr² = π × 9² = 81π.",
   },
+  // ───────────────────────── Diagram questions ─────────────────────────
+  {
+    id: "mk-061",
+    subject: "mk",
+    topic: "Geometry",
+    difficulty: 2,
+    figure: {
+      alt: "A right triangle. The vertical leg is 5 cm, the hypotenuse is 13 cm, and the horizontal leg along the bottom is labeled x.",
+      svg: "<svg viewBox=\"0 0 360 210\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"70,160 286,160 70,70\"/><path d=\"M70 146 L84 146 L84 160\" stroke-width=\"1.5\"/><text x=\"58\" y=\"120\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">5 cm</text><text x=\"190\" y=\"104\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">13 cm</text><text x=\"178\" y=\"184\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\" font-size=\"14\">x</text></svg>",
+    },
+    question: "What is the length of the side labeled x in the right triangle shown?",
+    choices: ["8 cm", "18 cm", "12 cm", "√194 cm"],
+    answer: 2,
+    explanation:
+      "By the Pythagorean theorem, x² + 5² = 13², so x² = 169 − 25 = 144 and x = 12 cm.",
+  },
+  {
+    id: "mk-062",
+    subject: "mk",
+    topic: "Geometry",
+    difficulty: 1,
+    figure: {
+      alt: "A triangle with base angles of 52° on the left and 73° on the right. The angle at the top is labeled x°.",
+      svg: "<svg viewBox=\"0 0 360 230\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"90,200 270,200 219.4,34.4\"/><path d=\"M114 200 A24 24 0 0 0 104.8 181.1\" stroke-width=\"1.5\"/><path d=\"M263 177 A24 24 0 0 0 246 200\" stroke-width=\"1.5\"/><path d=\"M205.9 51.7 A22 22 0 0 0 225.8 55.4\" stroke-width=\"1.5\" stroke=\"var(--accent)\"/><text x=\"133\" y=\"189\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">52°</text><text x=\"233\" y=\"184\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">73°</text><text x=\"214\" y=\"80\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\">x°</text></svg>",
+    },
+    question: "What is the value of x in the triangle shown?",
+    choices: ["55", "125", "65", "235"],
+    answer: 0,
+    explanation:
+      "The angles of a triangle add up to 180°, so x = 180 − 52 − 73 = 55.",
+  },
+  {
+    id: "mk-063",
+    subject: "mk",
+    topic: "Geometry",
+    difficulty: 2,
+    figure: {
+      alt: "An isosceles triangle. The two slanted sides carry matching tick marks showing they are equal, the angle between them at the top is 40°, and one of the angles at the base is labeled x°.",
+      svg: "<svg viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"125.4,186 234.6,186 180,36\"/><line x1=\"147.1\" y1=\"109\" x2=\"158.3\" y2=\"113\"/><line x1=\"201.7\" y1=\"113\" x2=\"212.9\" y2=\"109\"/><path d=\"M171.1 60.4 A26 26 0 0 0 188.9 60.4\" stroke-width=\"1.5\"/><path d=\"M227.1 165.3 A22 22 0 0 0 212.6 186\" stroke-width=\"1.5\" stroke=\"var(--accent)\"/><text x=\"180\" y=\"94\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">40°</text><text x=\"203\" y=\"172\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\">x°</text></svg>",
+    },
+    question: "The tick marks show two equal sides. What is the value of x?",
+    choices: ["40", "50", "140", "70"],
+    answer: 3,
+    explanation:
+      "The angles opposite the equal sides are equal, so the two base angles share 180 − 40 = 140 degrees. Each is 140 ÷ 2 = 70.",
+  },
+  {
+    id: "mk-064",
+    subject: "mk",
+    topic: "Geometry",
+    difficulty: 2,
+    figure: {
+      alt: "Two horizontal parallel lines, a on top and b below, cut by a slanted transversal. At the upper intersection the angle above line a and to the left of the transversal is 124°. At the lower intersection the angle above line b and to the right of the transversal is labeled x°.",
+      svg: "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"40\" y1=\"70\" x2=\"316\" y2=\"70\"/><line x1=\"40\" y1=\"150\" x2=\"316\" y2=\"150\"/><path d=\"M276 64 L283 70 L276 76 M276 144 L283 150 L276 156\" stroke-width=\"1.5\"/><line x1=\"126\" y1=\"190\" x2=\"234\" y2=\"30\"/><path d=\"M218.1 53.4 A20 20 0 0 0 186.9 70\" stroke-width=\"1.5\"/><path d=\"M173 150 A20 20 0 0 0 164.2 133.4\" stroke-width=\"1.5\" stroke=\"var(--accent)\"/><text x=\"182\" y=\"42\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">124°</text><text x=\"190\" y=\"138\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\">x°</text><text x=\"330\" y=\"74\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">a</text><text x=\"330\" y=\"154\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">b</text></svg>",
+    },
+    question: "Lines a and b are parallel. What is the value of x?",
+    choices: ["124", "56", "34", "66"],
+    answer: 1,
+    explanation:
+      "The angle in the same position at the lower intersection (above line b, left of the transversal) is also 124° because corresponding angles are equal. Angle x sits beside it on a straight line, so x = 180 − 124 = 56.",
+  },
+  {
+    id: "mk-065",
+    subject: "mk",
+    topic: "Geometry",
+    difficulty: 1,
+    figure: {
+      alt: "A straight horizontal line with two rays rising from the same point on it, forming three angles side by side: 67° on the left, x° in the middle, and 38° on the right.",
+      svg: "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"30\" y1=\"170\" x2=\"330\" y2=\"170\"/><line x1=\"180\" y1=\"170\" x2=\"282.4\" y2=\"90\"/><line x1=\"180\" y1=\"170\" x2=\"129.2\" y2=\"50.3\"/><circle cx=\"180\" cy=\"170\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M216 170 A36 36 0 0 0 208.4 147.8\" stroke-width=\"1.5\"/><path d=\"M168.3 142.4 A30 30 0 0 0 150 170\" stroke-width=\"1.5\"/><path d=\"M198.9 155.2 A24 24 0 0 0 170.6 147.9\" stroke-width=\"1.5\" stroke=\"var(--accent)\"/><text x=\"245\" y=\"158\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">38°</text><text x=\"133\" y=\"150\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">67°</text><text x=\"193\" y=\"130\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\">x°</text></svg>",
+    },
+    question: "The three angles shown lie along a straight line. What is the value of x?",
+    choices: ["105", "75", "85", "255"],
+    answer: 1,
+    explanation:
+      "Angles on a straight line add up to 180°, so x = 180 − 67 − 38 = 75.",
+  },
+  {
+    id: "mk-066",
+    subject: "mk",
+    topic: "Geometry",
+    difficulty: 2,
+    figure: {
+      alt: "Two straight lines crossing in an X. The angle opening to the left is labeled (2x + 10)° and the angle directly opposite it, opening to the right, is 70°.",
+      svg: "<svg viewBox=\"0 0 360 210\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"60\" y1=\"21\" x2=\"300\" y2=\"189\"/><line x1=\"60\" y1=\"189\" x2=\"300\" y2=\"21\"/><path d=\"M202.9 121.1 A28 28 0 0 0 202.9 88.9\" stroke-width=\"1.5\"/><path d=\"M157.1 88.9 A28 28 0 0 0 157.1 121.1\" stroke-width=\"1.5\" stroke=\"var(--accent)\"/><text x=\"216\" y=\"110\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">70°</text><text x=\"146\" y=\"110\" text-anchor=\"end\" fill=\"var(--accent)\" stroke=\"none\">(2x + 10)°</text></svg>",
+    },
+    question: "Two straight lines cross as shown. What is the value of x?",
+    choices: ["35", "40", "50", "30"],
+    answer: 3,
+    explanation:
+      "Vertical (opposite) angles are equal, so 2x + 10 = 70. Then 2x = 60 and x = 30.",
+  },
+  {
+    id: "mk-067",
+    subject: "mk",
+    topic: "Geometry",
+    difficulty: 2,
+    figure: {
+      alt: "A rectangle 15 ft long and 8 ft high with a diagonal drawn from the lower left corner to the upper right corner. The diagonal is labeled d.",
+      svg: "<svg viewBox=\"0 0 360 210\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"36\" width=\"240\" height=\"128\"/><line x1=\"60\" y1=\"164\" x2=\"300\" y2=\"36\" stroke=\"var(--accent)\"/><path d=\"M288 164 L288 152 L300 152\" stroke-width=\"1.5\"/><text x=\"180\" y=\"186\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">15 ft</text><text x=\"310\" y=\"105\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">8 ft</text><text x=\"166\" y=\"92\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\" font-size=\"14\">d</text></svg>",
+    },
+    question: "What is the length of the diagonal d of the rectangle shown?",
+    choices: ["17 ft", "23 ft", "√161 ft", "46 ft"],
+    answer: 0,
+    explanation:
+      "The diagonal is the hypotenuse of a right triangle with legs 8 and 15: d² = 8² + 15² = 64 + 225 = 289, so d = 17 ft.",
+  },
+  {
+    id: "mk-068",
+    subject: "mk",
+    topic: "Geometry",
+    difficulty: 2,
+    figure: {
+      alt: "An L-shaped figure with all right angles. The bottom side is 10 m, the left side is 8 m, the top side is 4 m, and the short right side is 3 m.",
+      svg: "<svg viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"90,180 270,180 270,126 162,126 162,36 90,36\" fill=\"var(--sunken)\"/><text x=\"180\" y=\"201\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">10 m</text><text x=\"80\" y=\"113\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">8 m</text><text x=\"126\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">4 m</text><text x=\"280\" y=\"158\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">3 m</text></svg>",
+    },
+    question: "All corners of the figure shown are right angles. What is its area?",
+    choices: ["25 m²", "62 m²", "50 m²", "80 m²"],
+    answer: 2,
+    explanation:
+      "Split the figure into a 10 × 3 rectangle along the bottom and a 4 × 5 rectangle above it (8 − 3 = 5). Area = 30 + 20 = 50 m².",
+  },
+  {
+    id: "mk-069",
+    subject: "mk",
+    topic: "Geometry",
+    difficulty: 3,
+    figure: {
+      alt: "An L-shaped figure with all right angles. The bottom side is 12 in, the right side is 9 in, the top side is 7 in, and the short left side is 5 in. The two sides of the inside step are not labeled.",
+      svg: "<svg viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"80,180 272,180 272,36 160,36 160,100 80,100\"/><text x=\"176\" y=\"201\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">12 in</text><text x=\"282\" y=\"113\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">9 in</text><text x=\"216\" y=\"26\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">7 in</text><text x=\"70\" y=\"145\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">5 in</text></svg>",
+    },
+    question: "All corners of the figure shown are right angles. What is its perimeter?",
+    choices: ["33 in", "38 in", "88 in", "42 in"],
+    answer: 3,
+    explanation:
+      "The unlabeled sides are 12 − 7 = 5 in and 9 − 5 = 4 in. Perimeter = 12 + 9 + 7 + 5 + 5 + 4 = 42 in.",
+  },
+  {
+    id: "mk-070",
+    subject: "mk",
+    topic: "Geometry",
+    difficulty: 1,
+    figure: {
+      alt: "A parallelogram with a base of 11 cm and a slanted side of 8 cm. A dashed line perpendicular to the base shows a height of 6 cm.",
+      svg: "<svg viewBox=\"0 0 360 210\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,170 226,170 310.7,74 134.7,74\"/><line x1=\"134.7\" y1=\"74\" x2=\"134.7\" y2=\"170\" stroke=\"var(--muted)\" stroke-dasharray=\"5 5\" stroke-width=\"1.5\"/><path d=\"M134.7 158 L146.7 158 L146.7 170\" stroke-width=\"1.5\" stroke=\"var(--muted)\"/><text x=\"138\" y=\"192\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">11 cm</text><text x=\"84\" y=\"118\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">8 cm</text><text x=\"144\" y=\"124\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">6 cm</text></svg>",
+    },
+    question: "What is the area of the parallelogram shown?",
+    choices: ["66 cm²", "88 cm²", "33 cm²", "38 cm²"],
+    answer: 0,
+    explanation:
+      "Area of a parallelogram = base × height = 11 × 6 = 66 cm². The slanted side of 8 cm is not the height.",
+  },
+  {
+    id: "mk-071",
+    subject: "mk",
+    topic: "Geometry",
+    difficulty: 2,
+    figure: {
+      alt: "A trapezoid with parallel sides of 8 ft on top and 14 ft on the bottom. A dashed line perpendicular to the bases shows a height of 5 ft.",
+      svg: "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"68,160 292,160 244,80 116,80\"/><line x1=\"116\" y1=\"80\" x2=\"116\" y2=\"160\" stroke=\"var(--muted)\" stroke-dasharray=\"5 5\" stroke-width=\"1.5\"/><path d=\"M116 148 L128 148 L128 160\" stroke-width=\"1.5\" stroke=\"var(--muted)\"/><text x=\"180\" y=\"68\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">8 ft</text><text x=\"180\" y=\"182\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">14 ft</text><text x=\"126\" y=\"124\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">5 ft</text></svg>",
+    },
+    question: "What is the area of the trapezoid shown?",
+    choices: ["40 ft²", "110 ft²", "55 ft²", "70 ft²"],
+    answer: 2,
+    explanation:
+      "Area of a trapezoid = ½ × (sum of the parallel sides) × height = ½ × (8 + 14) × 5 = ½ × 22 × 5 = 55 ft².",
+  },
+  {
+    id: "mk-072",
+    subject: "mk",
+    topic: "Geometry",
+    difficulty: 2,
+    figure: {
+      alt: "A circle with a line drawn straight across through its center from edge to edge. That line is labeled 14 cm.",
+      svg: "<svg viewBox=\"0 0 360 210\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"180\" cy=\"105\" r=\"85\"/><line x1=\"95\" y1=\"105\" x2=\"265\" y2=\"105\" stroke=\"var(--muted)\"/><circle cx=\"180\" cy=\"105\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"180\" y=\"96\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">14 cm</text></svg>",
+    },
+    question: "The line through the center of the circle is a diameter. What is the area of the circle?",
+    choices: ["14π cm²", "49π cm²", "28π cm²", "196π cm²"],
+    answer: 1,
+    explanation:
+      "The radius is half the diameter: 14 ÷ 2 = 7 cm. Area = πr² = π × 7² = 49π cm².",
+  },
+  {
+    id: "mk-073",
+    subject: "mk",
+    topic: "Geometry",
+    difficulty: 3,
+    figure: {
+      alt: "A square with sides of 10 in. A circle fits exactly inside it, touching all four sides. The four corner regions between the circle and the square are shaded.",
+      svg: "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"100\" y=\"20\" width=\"160\" height=\"160\" fill=\"var(--sunken)\"/><circle cx=\"180\" cy=\"100\" r=\"80\" fill=\"var(--surface)\"/><text x=\"180\" y=\"202\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">10 in</text></svg>",
+    },
+    question: "A circle is inscribed in the square shown. What is the area of the shaded region?",
+    choices: ["(100 − 25π) in²", "(100 − 10π) in²", "25π in²", "(40 − 10π) in²"],
+    answer: 0,
+    explanation:
+      "The square's area is 10 × 10 = 100 in². The circle's diameter equals the side, so its radius is 5 and its area is 25π in². Shaded area = (100 − 25π) in².",
+  },
+  {
+    id: "mk-074",
+    subject: "mk",
+    topic: "Geometry",
+    difficulty: 3,
+    figure: {
+      alt: "Triangle ABC with A at the top and BC along the bottom. Point D is on side AB and point E is on side AC, and segment DE is parallel to BC. AD = 6, DB = 3, DE = 8, and BC is labeled x.",
+      svg: "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"150,30 60,186 300,186\"/><line x1=\"90\" y1=\"134\" x2=\"250\" y2=\"134\"/><path d=\"M166 128 L173 134 L166 140 M176 180 L183 186 L176 192\" stroke-width=\"1.5\"/><text x=\"150\" y=\"22\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">A</text><text x=\"52\" y=\"198\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">B</text><text x=\"308\" y=\"198\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">C</text><text x=\"82\" y=\"132\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">D</text><text x=\"258\" y=\"132\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">E</text><text x=\"108\" y=\"82\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">6</text><text x=\"62\" y=\"164\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">3</text><text x=\"196\" y=\"126\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">8</text><text x=\"200\" y=\"207\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\" font-size=\"14\">x</text></svg>",
+    },
+    question: "In the figure shown, DE is parallel to BC. What is the length of BC, labeled x?",
+    choices: ["4", "11", "12", "16"],
+    answer: 2,
+    explanation:
+      "Triangles ADE and ABC are similar, and AB = 6 + 3 = 9. So DE/BC = AD/AB gives 8/x = 6/9, and x = 8 × 9 ÷ 6 = 12.",
+  },
+  {
+    id: "mk-075",
+    subject: "mk",
+    topic: "Geometry",
+    difficulty: 2,
+    figure: {
+      alt: "A rectangular box drawn in three dimensions. It is 6 cm long, 4 cm deep, and 3 cm high.",
+      svg: "<svg viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M70 170 L120 135 L300 135 M120 135 L120 45\" stroke=\"var(--muted)\" stroke-width=\"1.25\" stroke-dasharray=\"4 5\"/><rect x=\"70\" y=\"80\" width=\"180\" height=\"90\"/><path d=\"M70 80 L120 45 L300 45 L250 80 M300 45 L300 135 L250 170\"/><text x=\"160\" y=\"192\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">6 cm</text><text x=\"60\" y=\"130\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">3 cm</text><text x=\"286\" y=\"166\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">4 cm</text></svg>",
+    },
+    question: "What is the total surface area of the rectangular box shown?",
+    choices: ["54 cm²", "108 cm²", "72 cm²", "96 cm²"],
+    answer: 1,
+    explanation:
+      "Surface area = 2(lw + lh + wh) = 2(6 × 4 + 6 × 3 + 4 × 3) = 2(24 + 18 + 12) = 2 × 54 = 108 cm².",
+  },
+  {
+    id: "mk-076",
+    subject: "mk",
+    topic: "Geometry",
+    difficulty: 2,
+    figure: {
+      alt: "An upright cylinder. A line from the center of the top to its edge is labeled 4 m, and the height of the cylinder is labeled 10 m.",
+      svg: "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"170\" cy=\"50\" rx=\"62\" ry=\"22\"/><line x1=\"108\" y1=\"50\" x2=\"108\" y2=\"178\"/><line x1=\"232\" y1=\"50\" x2=\"232\" y2=\"178\"/><path d=\"M108 178 A62 22 0 0 0 232 178\"/><path d=\"M108 178 A62 22 0 0 1 232 178\" stroke=\"var(--muted)\" stroke-width=\"1.25\" stroke-dasharray=\"4 5\"/><line x1=\"170\" y1=\"50\" x2=\"232\" y2=\"50\" stroke=\"var(--muted)\"/><circle cx=\"170\" cy=\"50\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"198\" y=\"44\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">4 m</text><text x=\"244\" y=\"118\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">10 m</text></svg>",
+    },
+    question: "What is the volume of the cylinder shown?",
+    choices: ["40π m³", "80π m³", "400π m³", "160π m³"],
+    answer: 3,
+    explanation:
+      "Volume = πr²h = π × 4² × 10 = π × 16 × 10 = 160π m³.",
+  },
+  {
+    id: "mk-077",
+    subject: "mk",
+    topic: "Geometry",
+    difficulty: 3,
+    figure: {
+      alt: "A five-sided polygon. Four of its interior angles are labeled 100°, 110°, 95° and 120°, and the fifth interior angle is labeled x°.",
+      svg: "<svg viewBox=\"0 0 360 225\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"100,198 250,198 287.6,94.6 197,52.4 87.8,128.9\"/><text x=\"126\" y=\"186\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">100°</text><text x=\"226\" y=\"186\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">110°</text><text x=\"256\" y=\"111\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">95°</text><text x=\"194\" y=\"88\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">120°</text><text x=\"118\" y=\"135\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\">x°</text></svg>",
+    },
+    question: "What is the value of x in the pentagon shown?",
+    choices: ["108", "125", "295", "115"],
+    answer: 3,
+    explanation:
+      "The interior angles of a pentagon add up to (5 − 2) × 180 = 540°. The four known angles total 100 + 110 + 95 + 120 = 425, so x = 540 − 425 = 115.",
+  },
+  {
+    id: "mk-078",
+    subject: "mk",
+    topic: "Geometry",
+    difficulty: 2,
+    figure: {
+      alt: "A triangle whose base is extended to the right past the right-hand vertex. The interior angle at the left vertex is 55° and the interior angle at the top vertex is 68°. The exterior angle formed at the right vertex, between the extended base and the right side of the triangle, is labeled x°.",
+      svg: "<svg viewBox=\"0 0 360 210\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,180 230,180 143.4,46.6\"/><line x1=\"230\" y1=\"180\" x2=\"330\" y2=\"180\"/><path d=\"M76 180 A26 26 0 0 0 64.9 158.7\" stroke-width=\"1.5\"/><path d=\"M130.8 64.6 A22 22 0 0 0 155.4 65.1\" stroke-width=\"1.5\"/><path d=\"M254 180 A24 24 0 0 0 216.9 159.9\" stroke-width=\"1.5\" stroke=\"var(--accent)\"/><text x=\"95\" y=\"168\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">55°</text><text x=\"143\" y=\"94\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">68°</text><text x=\"256\" y=\"146\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\">x°</text></svg>",
+    },
+    question: "One side of the triangle is extended as shown. What is the value of x?",
+    choices: ["57", "123", "112", "125"],
+    answer: 1,
+    explanation:
+      "An exterior angle of a triangle equals the sum of the two interior angles that are not next to it: x = 55 + 68 = 123.",
+  },
+  {
+    id: "mk-079",
+    subject: "mk",
+    topic: "Algebra",
+    difficulty: 2,
+    figure: {
+      alt: "A coordinate grid with x and y from −5 to 5. A straight line slopes downward from left to right and passes through marked points at (−2, 4) and (4, 1).",
+      svg: "<svg viewBox=\"0 0 360 280\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 20V260M60 260H300M84 20V260M60 236H300M108 20V260M60 212H300M132 20V260M60 188H300M156 20V260M60 164H300M180 20V260M60 140H300M204 20V260M60 116H300M228 20V260M60 92H300M252 20V260M60 68H300M276 20V260M60 44H300M300 20V260M60 20H300\" stroke=\"var(--line)\" stroke-width=\"1\"/><g stroke-width=\"1.5\"><line x1=\"50\" y1=\"140\" x2=\"312\" y2=\"140\"/><line x1=\"180\" y1=\"270\" x2=\"180\" y2=\"8\"/><path d=\"M306 135L313 140L306 145\"/><path d=\"M175 14L180 7L185 14\"/></g><text x=\"322\" y=\"144\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">x</text><text x=\"194\" y=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">y</text><g><text x=\"60\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−5</text><text x=\"174\" y=\"264\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−5</text><text x=\"84\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−4</text><text x=\"174\" y=\"240\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−4</text><text x=\"108\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−3</text><text x=\"174\" y=\"216\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−3</text><text x=\"132\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−2</text><text x=\"174\" y=\"192\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−2</text><text x=\"156\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−1</text><text x=\"174\" y=\"168\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−1</text><text x=\"204\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">1</text><text x=\"174\" y=\"120\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">1</text><text x=\"228\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">2</text><text x=\"174\" y=\"96\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">2</text><text x=\"252\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">3</text><text x=\"276\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">4</text><text x=\"174\" y=\"48\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">4</text><text x=\"300\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">5</text><text x=\"174\" y=\"24\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">5</text></g><line x1=\"74.4\" y1=\"15.2\" x2=\"304.8\" y2=\"130.4\" stroke=\"var(--accent)\" stroke-width=\"2.5\"/><circle cx=\"132\" cy=\"44\" r=\"4.5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"276\" cy=\"116\" r=\"4.5\" fill=\"var(--accent)\" stroke=\"none\"/></svg>",
+    },
+    question: "What is the slope of the line shown, which passes through the two marked points?",
+    choices: ["−1/2", "1/2", "−2", "2"],
+    answer: 0,
+    explanation:
+      "The marked points are (−2, 4) and (4, 1). Slope = change in y ÷ change in x = (1 − 4) ÷ (4 − (−2)) = −3/6 = −1/2.",
+  },
+  {
+    id: "mk-080",
+    subject: "mk",
+    topic: "Algebra",
+    difficulty: 1,
+    figure: {
+      alt: "A coordinate grid with x and y from −5 to 5. A straight line rises from left to right through marked points at (−4, 0), (0, 2) and (4, 4).",
+      svg: "<svg viewBox=\"0 0 360 280\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 20V260M60 260H300M84 20V260M60 236H300M108 20V260M60 212H300M132 20V260M60 188H300M156 20V260M60 164H300M180 20V260M60 140H300M204 20V260M60 116H300M228 20V260M60 92H300M252 20V260M60 68H300M276 20V260M60 44H300M300 20V260M60 20H300\" stroke=\"var(--line)\" stroke-width=\"1\"/><g stroke-width=\"1.5\"><line x1=\"50\" y1=\"140\" x2=\"312\" y2=\"140\"/><line x1=\"180\" y1=\"270\" x2=\"180\" y2=\"8\"/><path d=\"M306 135L313 140L306 145\"/><path d=\"M175 14L180 7L185 14\"/></g><text x=\"322\" y=\"144\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">x</text><text x=\"194\" y=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">y</text><g><text x=\"60\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−5</text><text x=\"174\" y=\"264\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−5</text><text x=\"174\" y=\"240\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−4</text><text x=\"108\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−3</text><text x=\"174\" y=\"216\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−3</text><text x=\"132\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−2</text><text x=\"174\" y=\"192\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−2</text><text x=\"156\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−1</text><text x=\"174\" y=\"168\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−1</text><text x=\"204\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">1</text><text x=\"174\" y=\"120\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">1</text><text x=\"228\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">2</text><text x=\"252\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">3</text><text x=\"174\" y=\"72\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">3</text><text x=\"276\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">4</text><text x=\"174\" y=\"48\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">4</text><text x=\"300\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">5</text><text x=\"174\" y=\"24\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">5</text></g><line x1=\"72\" y1=\"146\" x2=\"307.2\" y2=\"28.4\" stroke=\"var(--accent)\" stroke-width=\"2.5\"/><circle cx=\"84\" cy=\"140\" r=\"4.5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"180\" cy=\"92\" r=\"4.5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"276\" cy=\"44\" r=\"4.5\" fill=\"var(--accent)\" stroke=\"none\"/></svg>",
+    },
+    question: "What is the y-intercept of the line shown?",
+    choices: ["−4", "1/2", "2", "4"],
+    answer: 2,
+    explanation:
+      "The y-intercept is the y-value where the line crosses the y-axis. The line crosses the y-axis at (0, 2), so the y-intercept is 2. (The value −4 is where it crosses the x-axis.)",
+  },
+  {
+    id: "mk-081",
+    subject: "mk",
+    topic: "Algebra",
+    difficulty: 3,
+    figure: {
+      alt: "A coordinate grid with x and y from −5 to 5. A straight line slopes downward from left to right through marked points at (−3, 4), (0, 2) and (3, 0).",
+      svg: "<svg viewBox=\"0 0 360 280\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 20V260M60 260H300M84 20V260M60 236H300M108 20V260M60 212H300M132 20V260M60 188H300M156 20V260M60 164H300M180 20V260M60 140H300M204 20V260M60 116H300M228 20V260M60 92H300M252 20V260M60 68H300M276 20V260M60 44H300M300 20V260M60 20H300\" stroke=\"var(--line)\" stroke-width=\"1\"/><g stroke-width=\"1.5\"><line x1=\"50\" y1=\"140\" x2=\"312\" y2=\"140\"/><line x1=\"180\" y1=\"270\" x2=\"180\" y2=\"8\"/><path d=\"M306 135L313 140L306 145\"/><path d=\"M175 14L180 7L185 14\"/></g><text x=\"322\" y=\"144\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">x</text><text x=\"194\" y=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">y</text><g><text x=\"60\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−5</text><text x=\"174\" y=\"264\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−5</text><text x=\"84\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−4</text><text x=\"174\" y=\"240\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−4</text><text x=\"108\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−3</text><text x=\"174\" y=\"216\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−3</text><text x=\"132\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−2</text><text x=\"174\" y=\"192\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−2</text><text x=\"156\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−1</text><text x=\"174\" y=\"168\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−1</text><text x=\"204\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">1</text><text x=\"174\" y=\"120\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">1</text><text x=\"228\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">2</text><text x=\"174\" y=\"72\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">3</text><text x=\"174\" y=\"48\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">4</text><text x=\"300\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">5</text><text x=\"174\" y=\"24\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">5</text></g><line x1=\"72\" y1=\"20\" x2=\"309.6\" y2=\"178.4\" stroke=\"var(--accent)\" stroke-width=\"2.5\"/><circle cx=\"108\" cy=\"44\" r=\"4.5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"180\" cy=\"92\" r=\"4.5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"252\" cy=\"140\" r=\"4.5\" fill=\"var(--accent)\" stroke=\"none\"/></svg>",
+    },
+    question: "Which equation describes the line shown?",
+    choices: ["y = −(3/2)x + 2", "y = −(2/3)x + 2", "y = (2/3)x + 2", "y = −(2/3)x + 3"],
+    answer: 1,
+    explanation:
+      "The line crosses the y-axis at (0, 2), so b = 2. From (0, 2) to (3, 0) it falls 2 while running 3, so the slope is −2/3. The equation is y = −(2/3)x + 2.",
+  },
+  {
+    id: "mk-082",
+    subject: "mk",
+    topic: "Algebra",
+    difficulty: 1,
+    figure: {
+      alt: "A coordinate grid with x and y from −5 to 5. Point A is at (−4, −2) and point B is at (2, 4), joined by a line segment.",
+      svg: "<svg viewBox=\"0 0 360 280\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 20V260M60 260H300M84 20V260M60 236H300M108 20V260M60 212H300M132 20V260M60 188H300M156 20V260M60 164H300M180 20V260M60 140H300M204 20V260M60 116H300M228 20V260M60 92H300M252 20V260M60 68H300M276 20V260M60 44H300M300 20V260M60 20H300\" stroke=\"var(--line)\" stroke-width=\"1\"/><g stroke-width=\"1.5\"><line x1=\"50\" y1=\"140\" x2=\"312\" y2=\"140\"/><line x1=\"180\" y1=\"270\" x2=\"180\" y2=\"8\"/><path d=\"M306 135L313 140L306 145\"/><path d=\"M175 14L180 7L185 14\"/></g><text x=\"322\" y=\"144\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">x</text><text x=\"194\" y=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">y</text><g><text x=\"60\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−5</text><text x=\"174\" y=\"264\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−5</text><text x=\"84\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−4</text><text x=\"174\" y=\"240\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−4</text><text x=\"108\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−3</text><text x=\"174\" y=\"216\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−3</text><text x=\"174\" y=\"192\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−2</text><text x=\"156\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−1</text><text x=\"174\" y=\"168\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">−1</text><text x=\"204\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">1</text><text x=\"174\" y=\"120\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">1</text><text x=\"228\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">2</text><text x=\"252\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">3</text><text x=\"174\" y=\"72\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">3</text><text x=\"276\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">4</text><text x=\"174\" y=\"48\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">4</text><text x=\"300\" y=\"154\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">5</text><text x=\"174\" y=\"24\" text-anchor=\"end\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"11\">5</text></g><line x1=\"84\" y1=\"188\" x2=\"228\" y2=\"44\" stroke=\"var(--accent)\" stroke-width=\"2.5\"/><circle cx=\"84\" cy=\"188\" r=\"4.5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"228\" cy=\"44\" r=\"4.5\" fill=\"var(--accent)\" stroke=\"none\"/><text x=\"76\" y=\"206\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\" font-size=\"14\">A</text><text x=\"240\" y=\"38\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\" font-size=\"14\">B</text></svg>",
+    },
+    question: "What are the coordinates of the midpoint of segment AB shown on the grid?",
+    choices: ["(3, 3)", "(−2, 2)", "(1, 1)", "(−1, 1)"],
+    answer: 3,
+    explanation:
+      "A is (−4, −2) and B is (2, 4). Average the coordinates: x = (−4 + 2) ÷ 2 = −1 and y = (−2 + 4) ÷ 2 = 1, so the midpoint is (−1, 1).",
+  },
+  {
+    id: "mk-083",
+    subject: "mk",
+    topic: "Number Properties",
+    difficulty: 1,
+    figure: {
+      alt: "A number line from −5 to 5. A thick segment runs from −2 to 3, with a filled (closed) circle at −2 and an empty (open) circle at 3.",
+      svg: "<svg viewBox=\"0 0 360 160\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"26\" y1=\"90\" x2=\"334\" y2=\"90\" stroke-width=\"1.5\"/><path d=\"M33 85 L26 90 L33 95 M327 85 L334 90 L327 95\" stroke-width=\"1.5\"/><path d=\"M50 84V96M76 84V96M102 84V96M128 84V96M154 84V96M180 84V96M206 84V96M232 84V96M258 84V96M284 84V96M310 84V96\" stroke-width=\"1.5\"/><g><text x=\"50\" y=\"116\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">−5</text><text x=\"76\" y=\"116\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">−4</text><text x=\"102\" y=\"116\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">−3</text><text x=\"128\" y=\"116\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">−2</text><text x=\"154\" y=\"116\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">−1</text><text x=\"180\" y=\"116\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">0</text><text x=\"206\" y=\"116\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">1</text><text x=\"232\" y=\"116\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">2</text><text x=\"258\" y=\"116\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">3</text><text x=\"284\" y=\"116\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">4</text><text x=\"310\" y=\"116\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\" font-size=\"12\">5</text></g><line x1=\"128\" y1=\"90\" x2=\"258\" y2=\"90\" stroke=\"var(--accent)\" stroke-width=\"4\"/><circle cx=\"128\" cy=\"90\" r=\"6.5\" fill=\"var(--accent)\" stroke=\"var(--accent)\"/><circle cx=\"258\" cy=\"90\" r=\"6.5\" fill=\"var(--surface)\" stroke=\"var(--accent)\"/></svg>",
+    },
+    question: "Which inequality describes the set of numbers shown on the number line?",
+    choices: ["−2 < x ≤ 3", "−2 ≤ x ≤ 3", "−2 ≤ x < 3", "−2 < x < 3"],
+    answer: 2,
+    explanation:
+      "The closed circle at −2 means −2 is included (≤), and the open circle at 3 means 3 is not included (<). The shaded numbers satisfy −2 ≤ x < 3.",
+  },
+  {
+    id: "mk-084",
+    subject: "mk",
+    topic: "Number Properties",
+    difficulty: 1,
+    figure: {
+      alt: "A number line labeled 1, 2, 3 and 4. Four evenly spaced small tick marks divide each unit into five equal parts. Point P is on the third small tick mark to the right of 2.",
+      svg: "<svg viewBox=\"0 0 360 160\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"22\" y1=\"90\" x2=\"338\" y2=\"90\" stroke-width=\"1.5\"/><path d=\"M29 85 L22 90 L29 95 M331 85 L338 90 L331 95\" stroke-width=\"1.5\"/><path d=\"M45 80V100M135 80V100M225 80V100M315 80V100\" stroke-width=\"1.5\"/><path d=\"M63 85V95M81 85V95M99 85V95M117 85V95M153 85V95M171 85V95M189 85V95M207 85V95M243 85V95M261 85V95M279 85V95M297 85V95\" stroke-width=\"1.25\"/><g><text x=\"45\" y=\"120\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\">1</text><text x=\"135\" y=\"120\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\">2</text><text x=\"225\" y=\"120\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\">3</text><text x=\"315\" y=\"120\" text-anchor=\"middle\" fill=\"var(--muted)\" stroke=\"none\">4</text></g><circle cx=\"189\" cy=\"90\" r=\"5.5\" fill=\"var(--accent)\" stroke=\"none\"/><text x=\"189\" y=\"70\" text-anchor=\"middle\" fill=\"var(--accent)\" stroke=\"none\" font-size=\"14\">P</text></svg>",
+    },
+    question: "The tick marks on the number line are evenly spaced. What number does point P represent?",
+    choices: ["2.6", "2.3", "2.75", "2.8"],
+    answer: 0,
+    explanation:
+      "Each unit is divided into 5 equal parts, so each small space is 1 ÷ 5 = 0.2. P is 3 spaces to the right of 2: 2 + 3 × 0.2 = 2.6.",
+  },
 ];

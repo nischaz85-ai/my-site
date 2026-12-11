@@ -1,4 +1,4 @@
-export type SubjectId = "gs" | "ar" | "wk" | "pc" | "mk" | "ei" | "as" | "mc";
+export type SubjectId = "gs" | "ar" | "wk" | "pc" | "mk" | "ei" | "as" | "mc" | "ao";
 
 export type Subject = {
   id: SubjectId;
@@ -15,6 +15,22 @@ export type Subject = {
   test: { questions: number; minutes: number };
 };
 
+/**
+ * A diagram shown with a question, stored as inline SVG so it follows the
+ * site theme.
+ *
+ * Rules for the markup (checked by `npm run check:data`):
+ * - one <svg> element with a viewBox and no width or height attributes;
+ * - colors only as currentColor, none, or the theme variables var(--accent),
+ *   var(--muted), var(--line), var(--sunken) and var(--surface);
+ * - no <style>, <script>, <image>, <foreignObject>, event handlers or links.
+ */
+export type Figure = {
+  svg: string;
+  /** What the figure shows, for screen readers. Must not give away the answer. */
+  alt: string;
+};
+
 export type Question = {
   /** Unique, e.g. "gs-001". */
   id: string;
@@ -25,7 +41,15 @@ export type Question = {
   difficulty: 1 | 2 | 3;
   /** Reading passage shown above the question (Paragraph Comprehension only). */
   passage?: string;
+  /** Diagram shown above the question. */
+  figure?: Figure;
   question: string;
+  /**
+   * Picture choices, in the same order as `choices` (Assembling Objects). When
+   * present the pictures are shown and the `choices` text is used only as a
+   * label for screen readers.
+   */
+  choiceFigures?: [Figure, Figure, Figure, Figure];
   /** Exactly four choices. They are shuffled when shown, so never refer to a choice by letter or position. */
   choices: [string, string, string, string];
   /** Index (0-3) of the correct choice. */
@@ -40,7 +64,8 @@ export type LessonBlock =
   | { type: "table"; headers: string[]; rows: string[][] }
   | { type: "formula"; label: string; formula: string; note?: string }
   | { type: "example"; title?: string; problem: string; steps: string[]; answer: string }
-  | { type: "tip"; text: string };
+  | { type: "tip"; text: string }
+  | { type: "figure"; figure: Figure; caption?: string };
 
 export type LessonSection = {
   heading: string;

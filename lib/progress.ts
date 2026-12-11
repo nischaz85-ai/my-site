@@ -175,3 +175,25 @@ export function addTestRecord(record: TestRecord) {
 export function resetProgress() {
   update(() => EMPTY);
 }
+
+/** Forget answers for the given questions, or for every question if no ids are given. */
+export function resetQuestionStats(ids?: readonly string[]) {
+  update((current) => {
+    if (!ids) return { ...current, questions: {} };
+    const questions = { ...current.questions };
+    for (const id of ids) delete questions[id];
+    return { ...current, questions };
+  });
+}
+
+export function resetTests() {
+  update((current) => ({ ...current, tests: [] }));
+}
+
+export function resetCards() {
+  update((current) => ({ ...current, cards: {} }));
+}
+
+export function resetLessons() {
+  update((current) => ({ ...current, lessons: {} }));
+}

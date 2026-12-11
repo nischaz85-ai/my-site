@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { afqtQuestions, allQuestions, questionsBySubject } from "@/data/questions";
 import { getSubject } from "@/data/subjects";
-import { recordAnswer, useProgress } from "@/lib/progress";
+import { recordAnswer, resetQuestionStats, useProgress } from "@/lib/progress";
 import {
   type Focus,
   type QuizItem,
@@ -68,6 +68,7 @@ export function PracticeSession({
   );
   const [focus, setFocus] = useState<Focus>(initialFocus);
   const [length, setLength] = useState(10);
+  const [confirmingReset, setConfirmingReset] = useState(false);
 
   const [items, setItems] = useState<QuizItem[]>([]);
   const [index, setIndex] = useState(0);
@@ -79,6 +80,10 @@ export function PracticeSession({
     [info.pool, topic],
   );
   const missedCount = useMemo(() => missedQuestions(pool, progress).length, [pool, progress]);
+  const answeredInPool = useMemo(
+    () => pool.filter((q) => progress.questions[q.id]).length,
+    [pool, progress],
+  );
   const available = focus === "missed" ? missedCount : pool.length;
   const roundSize = Math.min(length, available);
 
@@ -138,6 +143,7 @@ export function PracticeSession({
   }, [phase, current, picked, choose, next]);
 
   if (phase === "setup") {
+    const resetLabel = topic === ALL_TOPICS ? info.title : topic;
     return (
       <div className="mx-auto max-w-2xl">
         <PageHeader label={info.label} title={info.title}>
@@ -185,6 +191,43 @@ export function PracticeSession({
             </p>
           </div>
         </div>
+
+        {answeredInPool > 0 ? (
+          <div className="mt-5">
+            {confirmingReset ? (
+              <div
+                role="alertdialog"
+                aria-label="Reset stats"
+                className="card flex flex-wrap items-center gap-3 p-4"
+              >
+                <p className="min-w-0 flex-1 basis-56 text-sm font-medium">
+                  Clear your saved answers for the {answeredInPool}{" "}
+                  {answeredInPool === 1 ? "question" : "questions"} you have answered in{" "}
+                  {resetLabel}? This can&apos;t be undone.
+                </p>
+                <button
+                  className="btn btn-sm bg-bad text-surface"
+                  onClick={() => {
+                    resetQuestionStats(pool.map((q) => q.id));
+                    setConfirmingReset(false);
+                  }}
+                >
+                  Yes, reset
+                </button>
+                <button className="btn btn-ghost btn-sm" onClick={() => setConfirmingReset(false)}>
+                  Cancel
+                </button>
+              </div>
+            ) : (
+              <button
+                className="text-sm text-muted underline-offset-4 hover:text-ink hover:underline"
+                onClick={() => setConfirmingReset(true)}
+              >
+                Reset stats for {resetLabel}
+              </button>
+            )}
+          </div>
+        ) : null}
       </div>
     );
   }

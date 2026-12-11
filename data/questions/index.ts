@@ -1,4 +1,5 @@
 import type { Question, SubjectId } from "@/lib/types";
+import { questions as ao } from "./ao";
 import { questions as ar } from "./ar";
 import { questions as as_ } from "./as";
 import { questions as ei } from "./ei";
@@ -17,6 +18,7 @@ export const questionsBySubject: Record<SubjectId, Question[]> = {
   ei,
   as: as_,
   mc,
+  ao,
 };
 
 export const allQuestions: Question[] = Object.values(questionsBySubject).flat();

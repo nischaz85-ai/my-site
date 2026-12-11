@@ -18,8 +18,11 @@ third-party service: content lives in the repository and study progress is saved
 
 Subjects covered: Arithmetic Reasoning, Word Knowledge, Paragraph Comprehension, Mathematics
 Knowledge (these four make up the AFQT), General Science, Electronics Information, Auto & Shop
-Information, and Mechanical Comprehension. Assembling Objects is not included because it needs
-picture-based questions.
+Information, Mechanical Comprehension, and Assembling Objects.
+
+Many questions in the science, math, electronics, shop, and mechanical sections come with a
+diagram, and Assembling Objects is entirely picture-based. Diagrams are inline SVG stored with the
+question, so there are no image files to manage.
 
 Practice-test sections use the question counts and time limits of the computer-based test
 (CAT-ASVAB). The "AFQT mix" percentage shown in the app is raw accuracy with the verbal sections
@@ -62,7 +65,9 @@ To change the built-in default instead, run
 
 Because the login is shared, progress (answers, completed lessons, flashcards, test history) is
 kept in each browser's local storage. It does not follow you to another device, and clearing site
-data erases it.
+data erases it. The dashboard has a "Reset progress" panel for clearing question stats, test
+history, flashcards, or lessons separately, and each practice setup screen can reset the stats for
+just that subject or topic.
 
 ## Editing content
 
@@ -77,3 +82,13 @@ data erases it.
 A question's `topic` must match one of its subject's topics exactly. Answer choices are shuffled
 when shown, so don't write choices like "all of the above". Run `npm run check:data` after
 editing.
+
+A question can carry a `figure` (`{ svg, alt }`): one `<svg viewBox="...">` element with no
+width or height, no scripts, styles, or links, and only theme colors (`currentColor`, `none`, or
+`var(--accent)`, `var(--muted)`, `var(--line)`, `var(--sunken)` and the other theme variables)
+so it works in light and dark mode. The `alt` text describes the drawing without giving away the
+answer. `npm run check:data` enforces these rules.
+
+The Assembling Objects questions and lessons are generated. Don't edit `data/questions/ao.ts` or
+`data/lessons/ao.ts` by hand; change `scripts/generate-ao.mjs` and run
+`node scripts/generate-ao.mjs`.

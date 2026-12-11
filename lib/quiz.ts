@@ -53,7 +53,31 @@ export function pickPracticeQuestions(
   }
   known.sort((a, b) => progress.questions[a.id].at - progress.questions[b.id].at);
   // Shuffle again so the review questions are not always at the end.
-  return shuffle([...fresh, ...known].slice(0, count));
+  return shuffle(balanceBySubject([...fresh, ...known]).slice(0, count));
+}
+
+/**
+ * Reorders questions so subjects take turns, keeping each subject's own
+ * order. Without this, a mixed round would mostly come from whichever
+ * subject has the biggest question bank.
+ */
+function balanceBySubject(ordered: Question[]): Question[] {
+  const queues = new Map<string, Question[]>();
+  for (const question of ordered) {
+    const queue = queues.get(question.subject);
+    if (queue) queue.push(question);
+    else queues.set(question.subject, [question]);
+  }
+  if (queues.size <= 1) return ordered;
+
+  const lanes = shuffle([...queues.values()]);
+  const result: Question[] = [];
+  for (let turn = 0; result.length < ordered.length; turn++) {
+    for (const lane of lanes) {
+      if (turn < lane.length) result.push(lane[turn]);
+    }
+  }
+  return result;
 }
 
 export function formatClock(totalSeconds: number): string {

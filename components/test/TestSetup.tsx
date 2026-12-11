@@ -9,7 +9,7 @@ import { AfqtBadge, CodeTag, PageHeader } from "../ui";
 import type { TestPlan } from "./TestRunner";
 
 /** Section order used on the real test. */
-const FULL_ORDER: SubjectId[] = ["gs", "ar", "wk", "pc", "mk", "ei", "as", "mc"];
+const FULL_ORDER: SubjectId[] = ["gs", "ar", "wk", "pc", "mk", "ei", "as", "mc", "ao"];
 const AFQT_ORDER: SubjectId[] = ["ar", "wk", "pc", "mk"];
 
 function totals(ids: SubjectId[]) {
@@ -60,11 +60,11 @@ export function TestSetup({ onStart }: { onStart: (plan: TestPlan) => void }) {
         </section>
 
         <section className="card flex flex-col p-5 sm:p-6">
-          <p className="label">All eight sections</p>
+          <p className="label">All nine sections</p>
           <h2 className="display mt-2 text-3xl">Full practice test</h2>
           <p className="mt-2 flex-1 leading-relaxed text-muted">
             Every section in test-day order, including the technical sections that decide which
-            jobs you qualify for. Set aside about three hours.
+            jobs you qualify for. Set aside a little over three hours.
           </p>
           <p className="mt-4 font-mono text-sm">
             {full.questions} questions · {full.minutes} min

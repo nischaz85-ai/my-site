@@ -160,6 +160,21 @@ body {
   }
 }
 
+/* Question diagrams: inline SVG drawn in the text color so it follows the theme. */
+.figure {
+  color: var(--ink);
+}
+.figure svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 20rem;
+  margin-inline: auto;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  overflow: visible;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

@@ -1,7 +1,7 @@
 import type { Subject, SubjectId } from "@/lib/types";
 
 /**
- * The eight ASVAB subtests covered by this site. Section lengths and time
+ * The ASVAB subtests covered by this site. Section lengths and time
  * limits follow the computer-adaptive test (CAT-ASVAB); Auto and Shop are
  * given as two short sections on the real test and are combined here.
  */
@@ -119,6 +119,15 @@ export const subjects: Subject[] = [
       "Work, Energy & Power",
     ],
     test: { questions: 15, minutes: 22 },
+  },
+  {
+    id: "ao",
+    code: "AO",
+    name: "Assembling Objects",
+    blurb: "Spatial puzzles: picturing how pieces fit together and how marked points connect.",
+    afqt: false,
+    topics: ["Puzzle Assembly", "Connecting Points"],
+    test: { questions: 15, minutes: 18 },
   },
 ];
 
